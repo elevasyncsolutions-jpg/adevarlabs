@@ -1,0 +1,24 @@
+Project name: VitaYield
+
+One-liner:
+AI-orchestrated RWA yield vaults on Solana.
+
+Description:
+VitaYield is an AI-orchestrated RWA yield vault MVP built for Solana. The demo shows a vault marketplace, AI allocation engine, rebalance simulation, transparent risk labels, and institutional-grade positioning for tokenized real-world asset yield. The project includes a Netlify-ready frontend demo plus Anchor program source for vault initialization, deposits, withdrawals, rebalance records, pause controls, events, and custom errors.
+
+Why it matters:
+RWA yield is growing, but most users cannot easily compare risk, understand allocation, or interact with vaults through a clean Solana-native UX. VitaYield turns RWA yield into a simple, transparent, AI-assisted vault experience.
+
+What is built:
+- Live Netlify frontend demo
+- AI strategy dashboard
+- RWA vault marketplace
+- Demo wallet, deposit, and rebalance interactions
+- Anchor program source included
+- Security and architecture documentation
+
+Tech stack:
+Netlify static frontend, Next.js source included, Tailwind UI source included, Solana/Anchor program source included.
+
+Current status:
+Demo-ready MVP. Frontend is deployable immediately on Netlify. Anchor source is included for technical review and future devnet deployment.
